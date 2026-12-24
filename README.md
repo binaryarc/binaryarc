@@ -16,7 +16,7 @@
 | Period | Company | Position | Role & Work |
 |---|---|---|---|
 | 2026.02 - Present | **ZIN Corporation** | 주임 | WMS Java/Spring MVC 백엔드 개발 |
-| 2023.01 - 2024.04 | **Bespin Global Tech Center** | 사원 | 클라우드 인프라 및 D-KMS 서버 운영 / EKS·GKE 클러스터 관리 / AWS 관리형 서비스 운영(MWAA, MSK, Global Accelerator, S3, RDS) / Terraform 모듈 개발 / 모니터링 및 장애 대응 |
+| 2023.01 - 2024.05 | **Bespin Global Tech Center** | 사원 | 클라우드 인프라 및 D-KMS 서버 운영 / EKS·GKE 클러스터 관리 / AWS 관리형 서비스 운영(MWAA, MSK, Global Accelerator, S3, RDS) / Terraform 모듈 개발 / 모니터링 및 장애 대응 |
 
 ---
 
