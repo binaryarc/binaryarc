@@ -12,7 +12,7 @@
 
 | 저장소 | 볼 수 있는 것 |
 |---|---|
-| [eks-msa-terraform](https://github.com/binaryarc/eks-msa-terraform) | VPC부터 EKS, RDS까지 만드는 Terraform 코드와 구성의 한계. 4인 팀의 팀장으로 Terraform 코드를 모두 작성했습니다. |
+| [eks-msa-terraform](https://github.com/binaryarc/eks-msa-terraform) | VPC부터 EKS, RDS까지 만드는 Terraform 코드와 구성의 한계. 4인 팀의 팀장으로 인프라 설계와 구축을 맡았습니다. |
 | [galaxy-keyboard-plus](https://github.com/binaryarc/galaxy-keyboard-plus) | 바뀐 서비스만 골라 배포하는 [Jenkinsfile](https://github.com/binaryarc/galaxy-keyboard-plus/blob/HEAD/Jenkinsfile). 6인 팀에서 CI/CD 환경 구축과 MCP 구조 설계를 맡았습니다. |
 | [fastboard](https://github.com/binaryarc/fastboard) | 1GB 서버에 맞춰 만든 보드게임 점수표 사이트 [fastboardapp.com](https://fastboardapp.com)과 [설계 결정 기록](https://github.com/binaryarc/fastboard/blob/main/docs/DECISIONS.md). 혼자 개발하고 운영합니다. |
 | [zeepseek](https://github.com/binaryarc/zeepseek) | 매물 주변 시설을 BallTree 반경 검색으로 찾는 [점수 계산 코드](https://github.com/binaryarc/zeepseek/blob/HEAD/ML/ML/app/modules/property_scoring/scoring_service.py). 6인 팀에서 추천 데이터와 매물 API를 맡았습니다. |
