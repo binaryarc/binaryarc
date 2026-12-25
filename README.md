@@ -1,119 +1,23 @@
-<div align="center">
+# 이진호 | DevOps 엔지니어
 
-# Jinho Lee
+클라우드 MSP에서 AWS와 GCP의 EKS, GKE 클러스터를 운영하고 Terraform 모듈을 개발했습니다.
+현재는 Java/Spring 기반 물류 시스템을 개발하고 있습니다.
 
-### DevOps / Platform Engineer | Kubernetes, AWS, Terraform | AI Infrastructure
+- 진코퍼레이션, 2026.02 – 현재: 물류 시스템(OMS, WMS) 개발, 사내 AI 모델 서빙 환경 검증
+- 베스핀글로벌테크센터, 2023.01 – 2024.05: AWS, GCP 인프라와 Kubernetes 클러스터 운영
 
-[![GitHub](https://img.shields.io/badge/GitHub-binaryarc-181717?style=flat-square&logo=github)](https://github.com/binaryarc)
-[![Email](https://img.shields.io/badge/Email-jjin4363%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jjin4363@gmail.com)
+[Notion 포트폴리오](https://ivy-bougon-89d.notion.site/18170798acca8096913bdd90462642a6) · [jjin4363@gmail.com](mailto:jjin4363@gmail.com)
 
-</div>
+## 대표 저장소
 
----
+| 저장소 | 볼 수 있는 것 |
+|---|---|
+| [eks-msa-terraform](https://github.com/binaryarc/eks-msa-terraform) | VPC부터 EKS, RDS까지 만드는 Terraform 코드와 구성의 한계. 4인 팀의 팀장으로 Terraform 코드를 모두 작성했습니다. |
+| [galaxy-keyboard-plus](https://github.com/binaryarc/galaxy-keyboard-plus) | 바뀐 서비스만 골라 배포하는 [Jenkinsfile](https://github.com/binaryarc/galaxy-keyboard-plus/blob/HEAD/Jenkinsfile). 6인 팀에서 CI/CD 환경 구축과 MCP 구조 설계를 맡았습니다. |
+| [fastboard](https://github.com/binaryarc/fastboard) | 1GB 서버에 맞춰 만든 보드게임 점수표 사이트 [fastboardapp.com](https://fastboardapp.com)과 [설계 결정 기록](https://github.com/binaryarc/fastboard/blob/main/docs/DECISIONS.md). 혼자 개발하고 운영합니다. |
+| [zeepseek](https://github.com/binaryarc/zeepseek) | 매물 주변 시설을 BallTree 반경 검색으로 찾는 [점수 계산 코드](https://github.com/binaryarc/zeepseek/blob/HEAD/ML/ML/app/modules/property_scoring/scoring_service.py). 6인 팀에서 추천 데이터와 매물 API를 맡았습니다. |
 
-## Career
+## 다른 팀 프로젝트
 
-| Period | Company | Position | Role & Work |
-|---|---|---|---|
-| 2026.02 - Present | **ZIN Corporation** | 주임 | WMS Java/Spring MVC 백엔드 개발 |
-| 2023.01 - 2024.05 | **Bespin Global Tech Center** | 사원 | 클라우드 인프라 및 D-KMS 서버 운영 / EKS·GKE 클러스터 관리 / AWS 관리형 서비스 운영(MWAA, MSK, Global Accelerator, S3, RDS) / Terraform 모듈 개발 / 모니터링 및 장애 대응 |
-
----
-
-## Projects
-
-| Project | Description | Main Stack |
-|---|---|---|
-| [**Galaxy Keyboard Plus**](https://github.com/binaryarc/galaxy-keyboard-plus) | **LLM, RAG, MCP**를 활용한 AI 키보드 앱. MCP API 및 매니저 처리 흐름, Google Maps MCP 연동, CI/CD 및 컨테이너 인프라 설계 | Java, Spring Boot, Python, FastAPI, MCP, RAG, Docker, Jenkins, Redis |
-| [**ZEEPSEEK**](https://github.com/binaryarc/zeepseek) | 개인화 부동산 추천 서비스. 콘텐츠 기반 필터링과 협업 필터링을 활용한 데이터 전처리, 점수 산정 및 추천 API 구현 | Java, Spring Boot, JPA, Python, FastAPI, scikit-learn, MySQL |
-| [**AQoO**](https://github.com/binaryarc/AQoO) | 방치형 수족관 웹 게임. 팀장으로서 OAuth2 인증, WebSocket/STOMP 기반 실시간 기능, REST API 및 Jenkins 기반 배포 구현 | Java, Spring Boot, JPA, STOMP, TypeScript, Docker, Jenkins |
-| [**Trip Clover**](https://www.notion.so/18170798acca81398271d3536a7e98ba?pvs=21) | 공공 관광 데이터와 OpenAI API를 활용한 여행 정보 플랫폼. 여행 게시판 및 API 기능, 데이터 파이프라인 구축. **SSAFY 1학기 최종 프로젝트 최우수상 수상** | Java, Spring Boot, MyBatis, MySQL, Vue, OpenAI API |
-| [**Cloud MSA Infrastructure**](https://www.notion.so/18170798acca818d807ad778c6b99ae8?pvs=21) | 팀장으로서 AWS 기반 고가용성 MSA 인프라 설계. EKS, Terraform 원격 상태 관리 및 CodeBuild/ECR/ArgoCD 배포 흐름 구축 | AWS, EKS, Terraform, Docker, ArgoCD, Prometheus, Grafana |
-
----
-
-## Education
-
-| Period | Program | Focus |
-|---|---|---|
-| 2024.07 - 2025.06 | **Samsung Software Academy For Youth (SSAFY)** | Java, Spring, Spring Boot, MyBatis, DB, JavaScript, Vue, Algorithm |
-| 2022.05 - 2022.12 | **Bespin Global Cloud Engineer Training** | Linux, AWS, GCP, Azure, Network, Docker, Kubernetes, Terraform, CI/CD |
-
----
-
-## Certifications
-
-| Certification | Issuer | Acquired |
-|---|---|---|
-| **AWS Certified Machine Learning Engineer – Associate (MLA-C01)** | AWS | 2026.10 |
-| **AWS Certified Solutions Architect – Professional** | AWS | 2023.09 |
-| **Certified Kubernetes Administrator (CKA)** | The Linux Foundation | 2023.10 |
-| **Engineer Information Processing** | HRD Korea | 2021.11 |
-| **PCCP Java Lv.3** | Programmers | 2025.09 |
-
----
-
-## Tech Stack
-
-### Backend
-
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square)
-![MyBatis](https://img.shields.io/badge/MyBatis-BE0000?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Valkey](https://img.shields.io/badge/Valkey-FF4438?style=flat-square&logo=valkey&logoColor=white)
-
-### Cloud / Infra
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-### CI/CD
-
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-
-### IaC
-
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-
-### Frontend
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-### AI
-
-![LLM](https://img.shields.io/badge/LLM-412991?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-5A45FF?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
-
----
-
-## Awards
-
-- **SSAFY Project Competition** — Top Excellence Award 1 time
-- **SSAFY Project Competition** — Excellence Award 4 times
-- **Social Innovation Idea Contest** — 1st Place
-
----
-
-<div align="center">
-
-**Backend / DevOps / SRE / LLM**
-
-</div>
+- [AQoO](https://github.com/binaryarc/AQoO): 6인 팀의 팀장. 로그인과 인증을 주로 개발하고 채팅방과 Jenkins 배포에 참여했습니다.
+- [Trip Clover](https://ivy-bougon-89d.notion.site/18170798acca81398271d3536a7e98ba): 2인 팀. 여행지 검색과 게시판 API를 개발했습니다.
