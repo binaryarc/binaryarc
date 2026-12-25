@@ -13,7 +13,7 @@
 | 저장소 | 볼 수 있는 것 |
 |---|---|
 | [eks-msa-terraform](https://github.com/binaryarc/eks-msa-terraform) | VPC부터 EKS, RDS까지 만드는 Terraform 코드와 구성의 한계. 4인 팀의 팀장으로 인프라 설계와 구축을 맡았습니다. |
-| [galaxy-keyboard-plus](https://github.com/binaryarc/galaxy-keyboard-plus) | 바뀐 서비스만 골라 배포하는 [Jenkinsfile](https://github.com/binaryarc/galaxy-keyboard-plus/blob/HEAD/Jenkinsfile). 6인 팀에서 CI/CD 환경 구축과 MCP 구조 설계를 맡았습니다. |
+| [galaxy-keyboard-plus](https://github.com/binaryarc/galaxy-keyboard-plus) | 바뀐 서비스만 골라 배포하는 [Jenkinsfile](https://github.com/binaryarc/galaxy-keyboard-plus/blob/HEAD/Jenkinsfile). 6인 팀에서 CI/CD와 인프라, MCP 서버 분리와 Google Maps MCP 연동을 맡았습니다. |
 | [zeepseek](https://github.com/binaryarc/zeepseek) | 매물 주변 시설을 BallTree 반경 검색으로 찾는 [점수 계산 코드](https://github.com/binaryarc/zeepseek/blob/HEAD/ML/ML/app/modules/property_scoring/scoring_service.py). 6인 팀에서 추천 데이터와 매물 API를 맡았습니다. |
 
 ## 다른 팀 프로젝트
